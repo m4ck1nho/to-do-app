@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasks</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-container">
+        <div class="progress-bar-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+
+        <header class="app-header">
+            <h1 class="app-title">TASKS</h1>
+            <p class="app-stats" id="task-stats">0 of 0 completed</p>
+        </header>
+
+        <div class="task-list-wrapper">
+            <ul class="task-list" id="task-list"></ul>
+            
+            <div class="empty-state" id="empty-state">
+                <div class="empty-state__icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+                    </svg>
+                </div>
+                <p class="empty-state__text">No tasks yet</p>
+                <p class="empty-state__subtext">Add your first task below</p>
+            </div>
+        </div>
+
+        <form class="input-section" id="task-form">
+            <div class="input-wrapper">
+                <input 
+                    type="text" 
+                    class="task-input" 
+                    id="task-input" 
+                    placeholder="Add a task..."
+                    autocomplete="off"
+                    aria-label="Enter a new task"
+                >
+                <button type="submit" class="add-btn" aria-label="Add task">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                </button>
+            </div>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
