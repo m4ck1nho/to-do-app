@@ -25,5 +25,4 @@ This is a study project I built to practice frontend development. The design is 
 
 ---
 
-*Built for learning purposes* ✨
 
